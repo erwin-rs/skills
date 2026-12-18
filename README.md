@@ -13,7 +13,7 @@ Agent skills for AI coding agents (Claude Code, Codex, Cursor, OpenCode, and mor
 ## Install
 
 ```bash
-npx skills add fedeclavero/skills --skill at-the-edge
+npx skills add erwin-rs/skills --skill at-the-edge
 ```
 
 Or browse on [skills.sh/fedeclavero/skills](https://skills.sh/fedeclavero/skills).
